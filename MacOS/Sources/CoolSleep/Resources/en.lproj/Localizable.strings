@@ -1,0 +1,54 @@
+"language.title" = "Language";
+"settings.title" = "Display Settings";
+"settings.done" = "Done";
+"settings.back" = "Back";
+"settings.close" = "Close Settings";
+
+"scale.title" = "Display Scale";
+"scale.clock" = "Clock Size";
+"scale.fitHint" = "Content scales down to fit smaller windows.";
+"scale.reset" = "Reset to Original Size";
+
+"font.clock" = "Clock Font";
+"font.text" = "Text Font";
+"font.original" = "Default";
+"font.sansSerif" = "Sans Serif";
+"font.rounded" = "Rounded";
+"font.serif" = "Serif";
+"font.monospaced" = "Monospaced";
+"font.digitalSeven" = "Digital-7";
+"font.retroClock" = "Retro Clock";
+"font.retroRounded" = "Retro Rounded";
+"font.cheri" = "Cheri";
+"font.collegeBlock" = "College Block";
+"font.simplyOlive" = "Simply Olive";
+
+"appearance.title" = "Appearance";
+"appearance.dark" = "Dark";
+"appearance.light" = "Light";
+
+"theme.title" = "Color Theme";
+"theme.mint" = "Mint";
+"theme.ocean" = "Ocean Blue";
+"theme.lavender" = "Lavender";
+"theme.amber" = "Amber";
+"theme.graphite" = "Graphite";
+"theme.custom" = "Custom";
+"theme.primaryColor" = "Accent Color";
+
+"artwork.onlineHighResolution" = "Online High-Resolution Artwork";
+"artwork.album" = "Album Artwork";
+"display.mode" = "Display Mode";
+"display.nowPlaying" = "Music Playback";
+"display.photoStandby" = "Photo Standby";
+"display.photoCount" = "Selected photos (%lld)";
+"display.slideshowInterval" = "Slideshow Interval";
+"display.slideshowSeconds" = "%lld sec";
+"artwork.chooseCustom" = "Choose Photos…";
+"artwork.replaceCustom" = "Replace Photos…";
+"artwork.importFailed" = "Could Not Add Image";
+"artwork.importFailedHint" = "Check that each photo can be opened and that you have enough disk space.";
+
+"clock.currentTime" = "Current time %@";
+"playback.nowPlaying" = "Now Playing";
+"playback.progress" = "Elapsed %@, total %@";

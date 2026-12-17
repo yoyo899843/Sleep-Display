@@ -1,0 +1,54 @@
+"language.title" = "語言";
+"settings.title" = "顯示設定";
+"settings.done" = "完成";
+"settings.back" = "返回";
+"settings.close" = "關閉設定";
+
+"scale.title" = "顯示比例";
+"scale.clock" = "時鐘大小";
+"scale.fitHint" = "視窗空間不足時會自動縮小。";
+"scale.reset" = "恢復原始大小";
+
+"font.clock" = "時鐘字體";
+"font.text" = "文字字體";
+"font.original" = "預設";
+"font.sansSerif" = "無襯線";
+"font.rounded" = "圓體";
+"font.serif" = "襯線";
+"font.monospaced" = "等寬";
+"font.digitalSeven" = "Digital-7";
+"font.retroClock" = "Retro Clock";
+"font.retroRounded" = "復古圓體";
+"font.cheri" = "Cheri";
+"font.collegeBlock" = "College Block";
+"font.simplyOlive" = "Simply Olive";
+
+"appearance.title" = "外觀";
+"appearance.dark" = "深色";
+"appearance.light" = "淺色";
+
+"theme.title" = "配色主題";
+"theme.mint" = "薄荷";
+"theme.ocean" = "海藍";
+"theme.lavender" = "薰衣草";
+"theme.amber" = "琥珀";
+"theme.graphite" = "石墨";
+"theme.custom" = "自訂";
+"theme.primaryColor" = "主色";
+
+"artwork.onlineHighResolution" = "線上高畫質封面";
+"artwork.album" = "專輯封面";
+"display.mode" = "畫面模式";
+"display.nowPlaying" = "音樂播放";
+"display.photoStandby" = "照片待機";
+"display.photoCount" = "已選 %lld 張照片";
+"display.slideshowInterval" = "換圖間隔";
+"display.slideshowSeconds" = "%lld 秒";
+"artwork.chooseCustom" = "選擇照片…";
+"artwork.replaceCustom" = "更換照片…";
+"artwork.importFailed" = "無法加入圖片";
+"artwork.importFailedHint" = "請確認每張照片都能開啟，且有足夠的磁碟空間。";
+
+"clock.currentTime" = "現在時間 %@";
+"playback.nowPlaying" = "播放中";
+"playback.progress" = "已播放 %@，總長 %@";

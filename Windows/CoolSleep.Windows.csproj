@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- 指定 Windows SDK 版本才能使用 Windows.Media.Control（系統媒體控制）。 -->
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>CoolSleepApp</RootNamespace>
+    <AssemblyName>CoolSleep</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- 讓 macOS／Linux 也能編譯 Windows 版。 -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+
+    <Product>Cool Sleep</Product>
+    <AssemblyTitle>Cool Sleep</AssemblyTitle>
+    <Description>Full-screen now playing display and clock for Windows</Description>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Shared/CoolSleep.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

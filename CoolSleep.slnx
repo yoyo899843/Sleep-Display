@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Linux/">
+    <Project Path="Linux/CoolSleep.Linux.csproj" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="Shared/CoolSleep.Shared.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/CoolSleep.Shared.Tests/CoolSleep.Shared.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Windows/">
+    <Project Path="Windows/CoolSleep.Windows.csproj" />
+  </Folder>
+</Solution>
